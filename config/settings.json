@@ -1,0 +1,12 @@
+{
+    "pinch_threshold": 42,
+    "double_click_hold": 0.8,
+    "scroll_speed": 1,
+    "cursor_speed": 0.5,
+    "margin": 160,
+    "smooth_buffer": 8,
+    "show_camera": true,
+    "sound_feedback": false,
+    "start_on_boot": false,
+    "calibrated": true
+}
